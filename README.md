@@ -28,7 +28,7 @@ output has not undergone assurance. It's a working first draft, meant to
 be reviewed by a qualified sustainability or assurance professional before
 publication — the tool states this directly in the generated report.
 
-**Live demo:** [add your GitHub Pages link here once enabled]
+**Run locally:** download [csrd-generator/index.html](./csrd-generator/index.html) and open it in your browser.
 
 ## Roadmap
 
