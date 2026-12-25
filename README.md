@@ -30,6 +30,27 @@ publication — the tool states this directly in the generated report.
 
 **Run locally:** download [csrd-generator/index.html](./csrd-generator/index.html) and open it in your browser.
 
+### Herramientas para pymes (Spanish)
+[`herramientas-pymes/`](./herramientas-pymes/) · [Open in the browser](https://thislucha.github.io/sustainability-tools/herramientas-pymes/)
+
+Ten sustainability calculators for small businesses in Spain. Each one is a
+single HTML file with its own design and a graphic that responds to the data.
+
+- [Huella de carbono](./herramientas-pymes/huella-de-carbono.html)
+- [Viajes de empresa](./herramientas-pymes/viajes-de-empresa.html)
+- [Desplazamientos al trabajo](./herramientas-pymes/desplazamientos-al-trabajo.html)
+- [Objetivo de reducción](./herramientas-pymes/objetivo-de-reduccion.html)
+- [Placas solares](./herramientas-pymes/placas-solares.html)
+- [Furgoneta eléctrica](./herramientas-pymes/furgoneta-electrica.html)
+- [Iluminación LED](./herramientas-pymes/iluminacion-led.html)
+- [Qué normas te afectan](./herramientas-pymes/normativa-de-sostenibilidad.html)
+- [Impuesto al plástico](./herramientas-pymes/impuesto-al-plastico.html)
+- [Umbral CBAM](./herramientas-pymes/umbral-cbam.html)
+
+Emission factors come from MITECO (version 6, 2025 data) and the UK
+Government 2026 conversion factors. Each page lists its formula, limits and
+sources. Results are estimates, not an audit or legal or tax advice.
+
 ## Roadmap
 
 Planned additions: a GRI-aligned report generator, a B Corp Impact
