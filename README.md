@@ -31,7 +31,7 @@ publication — the tool states this directly in the generated report.
 **Run locally:** download [csrd-generator/index.html](./csrd-generator/index.html) and open it in your browser.
 
 ### Herramientas para pymes (Spanish)
-[`herramientas-pymes/`](./herramientas-pymes/) · [Open in the browser](https://thislucha.github.io/sustainability-tools/herramientas-pymes/)
+[`herramientas-pymes/`](./herramientas-pymes/) · [Open in the browser](https://herramientas.rhizagroup.com/)
 
 Ten sustainability calculators for small businesses in Spain. Each one is a
 single HTML file with its own design and a graphic that responds to the data.
